@@ -1,6 +1,6 @@
 cask "noswoosh" do
-  version "1.7.7"
-  sha256 "a31be7d6b7bbee9fea3d1333ea588e1daf02af52ec379e83dcd52643ebbb5da7"
+  version "1.7.8"
+  sha256 "45c608616033f81470f613e83581e53c63f66d7269b45832ff80391ed4e92c59"
 
   url "https://github.com/mmathys/noswoosh/releases/download/v#{version}/noswoosh-#{version}.app.zip"
   name "noswoosh"
